@@ -1,0 +1,13 @@
+# Binários compilados
+*.exe
+*.o
+*.out
+*.obj
+
+# Arquivos pesados / instaladores / PDFs
+Claude Setup.exe
+*.pdf
+
+# Temporários
+.DS_Store
+Thumbs.db
